@@ -5,30 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f6a58">
 <meta name="robots" content="noindex">
-<title>십자포화 조준 시험판</title>
-  <script type="module" crossorigin src="./assets/index-DKgJD8uR.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dke0N1w9.css">
+<title>십자포화 자수 방 시험판</title>
+  <script type="module" crossorigin src="./assets/index-BC1F6D32.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CUvJ--F6.css">
 </head>
 <body>
 <div id="loading" role="status">실을 꿰는 중이에요…<small>처음 열 때는 몇 초 걸려요</small></div>
 <canvas id="view" aria-label="그림을 누른 채 겨누고, 놓으면 쏴요"></canvas>
 <div id="hud" hidden>
-  <button id="home" class="btn small">목록</button>
+  <button id="home" class="btn small">방으로</button>
   <div class="mid"><b id="name"></b> <small id="charge"></small><div class="count"><span id="pins"></span><span id="shots"></span></div></div>
   <button id="again" class="btn small">다시</button>
 </div>
+<div id="goal" hidden></div>
 <p id="trait" hidden></p>
 <p id="tip" role="status" hidden></p>
+<p id="bubble" role="status" hidden></p>
+<section id="room" hidden>
+  <header><h2 id="room-title"></h2><button id="sound" class="btn small"></button></header>
+  <div id="room-body"></div>
+  <div class="row"><button id="pickstage" class="btn">판 고르기</button><button id="gather" class="btn main"></button></div>
+</section>
 <section id="menu" class="sheet" hidden>
-  <h2>조준 시험판</h2>
-  <p>판과 동물을 고르고 시작하세요.</p>
+  <h2>실 모으러 가기</h2>
+  <p>판마다 나오는 실이 달라요. 필요한 색을 노려 보세요.</p>
   <div id="stages"></div>
   <div id="heroes"></div>
   <div class="skill"><b id="skill-name"></b><p id="skill-text"></p></div>
-  <div class="row"><a class="btn" href="../">원래 게임</a><button id="go" class="btn main">시작</button></div>
+  <div class="row"><button id="toroom" class="btn">방으로</button><button id="go" class="btn main">시작</button></div>
 </section>
 <section id="result" class="sheet low center" hidden>
   <div id="result-face"></div><div id="result-stars" class="stars"></div><h2 id="result-title"></h2><p id="result-text"></p><div id="result-buttons"></div>
-</section>
+</section>
 </body>
 </html>
