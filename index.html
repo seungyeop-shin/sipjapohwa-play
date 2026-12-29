@@ -7,10 +7,10 @@
 <meta name="description" content="털실 포탄으로 십자수를 풀어내고 열두 띠 동물과 함께하는 퍼즐 게임">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f6a58'/><path d='M8 8l16 16M24 8L8 24' stroke='%23f7c52e' stroke-width='7' stroke-linecap='round'/></svg>">
 <title>십자포화: 열두 띠 자수 대포</title>
-  <script type="module" crossorigin src="./assets/index-B9VXUP2g.js"></script>
+  <script type="module" crossorigin src="./assets/index-BfH6fleT.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/dist-WqJyy259.js">
   <link rel="modulepreload" crossorigin href="./assets/consent-status.enum-Bngv7SgN.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DSW_5hnC.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-Q9a4H-N3.css">
 </head>
 <body>
 <div id="loading" role="status">실을 꿰는 중이에요…<small>처음 열 때는 몇 초 걸려요</small></div>
@@ -24,12 +24,21 @@
 <div id="float"><button id="skill" class="btn main"><span id="skill-label"></span></button></div>
 <p id="turn" aria-label="판이 도는 때"></p>
 <p id="trait" hidden></p>
-<p id="tip" hidden></p>
+<p id="tip" role="status" hidden></p>
+<div id="hand" hidden></div>
 
 <section id="menu" class="sheet" hidden>
   <header><div class="turner"><button id="prev" class="btn small" aria-label="이전 장">‹</button><h2 id="chapter"></h2><button id="next" class="btn small" aria-label="다음 장">›</button></div><button id="hero-now" class="btn small" aria-label="동물 바꾸기"></button></header>
   <div id="levels"></div>
   <footer><span id="found"></span><button id="rank-open" class="btn small">랭킹</button><button id="sound" class="btn small"></button></footer>
+</section>
+
+<section id="story" class="sheet center" hidden>
+  <h1>십자포화</h1>
+  <div id="story-art"></div>
+  <p id="story-text" aria-live="polite"></p>
+  <div id="story-dots" aria-hidden="true"></div>
+  <div class="row"><button id="story-skip" class="btn">건너뛰기</button><button id="story-next" class="btn main"></button></div>
 </section>
 
 <section id="ready" class="sheet" hidden>
@@ -38,8 +47,8 @@
   <div id="heroes"></div>
   <div class="skill" id="skill-box"><b id="skill-name"></b><p id="skill-text"></p></div>
   <div class="skill" id="trait-box"><b id="trait-name"></b><p id="trait-text"></p></div>
-  <p id="later">다 만나면 원하는 동물을 골라서 할 수 있어요.</p>
-  <div class="row"><button id="to-list" class="btn">목록</button><button id="go" class="btn main"></button></div>
+  <p id="later">열둘 모두 힘을 되찾으면, 원하는 동물을 골라 함께할 수 있어요.</p>
+  <div class="row"><button id="retell" class="btn">이야기</button><button id="to-list" class="btn">목록</button><button id="go" class="btn main"></button></div>
 </section>
 
 <section id="rank" class="sheet" hidden>
