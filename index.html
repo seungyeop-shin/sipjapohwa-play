@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6a58">
+<meta name="description" content="털실 포탄으로 십자수를 풀어내고 열두 띠 동물과 함께하는 퍼즐 게임">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f6a58'/><path d='M8 8l16 16M24 8L8 24' stroke='%23f7c52e' stroke-width='7' stroke-linecap='round'/></svg>">
+<title>십자포화: 열두 띠 자수 대포</title>
+  <script type="module" crossorigin src="./assets/index-nzAk1532.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/dist-WqJyy259.js">
+  <link rel="modulepreload" crossorigin href="./assets/consent-status.enum-Bngv7SgN.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CmupUWr4.css">
+</head>
+<body>
+<canvas id="view" aria-label="게임판. 숫자 키 1~4로 줄을 고를 수 있어요."></canvas>
+
+<div id="hud" hidden>
+  <button id="home" class="btn small">목록</button>
+  <div class="mid"><b id="name"></b> <small id="charge"></small><div class="track"><i id="bar"></i></div></div>
+  <button id="again" class="btn small">다시</button>
+</div>
+<div id="float"><button id="skill" class="btn main"><span id="skill-label"></span></button></div>
+<p id="turn" aria-label="판이 도는 때"></p>
+<p id="trait" hidden></p>
+<p id="tip" hidden></p>
+
+<section id="menu" class="sheet" hidden>
+  <header><div class="turner"><button id="prev" class="btn small" aria-label="이전 장">‹</button><h2 id="chapter"></h2><button id="next" class="btn small" aria-label="다음 장">›</button></div><button id="hero-now" class="btn small" aria-label="동물 바꾸기"></button></header>
+  <div id="levels"></div>
+  <footer><span id="found"></span><button id="rank-open" class="btn small">랭킹</button><button id="sound" class="btn small"></button></footer>
+</section>
+
+<section id="ready" class="sheet" hidden>
+  <h1>십자포화</h1>
+  <p class="lead" id="lead"></p>
+  <div id="heroes"></div>
+  <div class="skill" id="skill-box"><b id="skill-name"></b><p id="skill-text"></p></div>
+  <div class="skill" id="trait-box"><b id="trait-name"></b><p id="trait-text"></p></div>
+  <p id="later">다 만나면 원하는 동물을 골라서 할 수 있어요.</p>
+  <div class="row"><button id="to-list" class="btn">목록</button><button id="go" class="btn main"></button></div>
+</section>
+
+<section id="rank" class="sheet" hidden>
+  <h2>랭킹</h2>
+  <form id="rank-form"><input id="rank-name" maxlength="10" minlength="2" required placeholder="이름 (2~10자)" aria-label="랭킹 이름" autocomplete="off"><button class="btn main">정하기</button></form>
+  <p id="rank-note" role="status"></p>
+  <ol id="rank-list"></ol>
+  <div class="row"><button id="rank-back" class="btn main">목록으로</button><button id="rank-forget" class="btn">내 기록 지우기</button></div>
+</section>
+
+<section id="result" class="sheet low center" hidden>
+  <div id="result-face"></div>
+  <div id="result-stars" class="stars"></div>
+  <h2 id="result-title"></h2>
+  <p id="result-text"></p>
+  <div id="result-buttons"></div>
+</section>
+</body>
+</html>
