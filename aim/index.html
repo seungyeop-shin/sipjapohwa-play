@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#1f6a58">
 <meta name="robots" content="noindex">
 <title>십자포화 자수 마을 시험판</title>
-  <script type="module" crossorigin src="./assets/index-B3ABnjiG.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bs7i9XXO.css">
+  <script type="module" crossorigin src="./assets/index-DdKziQ2R.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BnljuF7k.css">
 </head>
 <body>
 <div id="loading" role="status">실을 꿰는 중이에요…<small>처음 열 때는 몇 초 걸려요</small></div>
@@ -18,14 +18,21 @@
   <button id="again" class="btn small">다시</button>
 </div>
 <div id="goal" hidden></div>
+<button id="trick" class="btn" hidden></button>
 <p id="trait" hidden></p>
 <p id="tip" role="status" hidden></p>
 <p id="bubble" role="status" hidden></p>
 <p id="found" role="status" hidden></p>
 <section id="room" hidden>
-  <header><h2 id="room-title"></h2><button id="book" class="btn small"></button><button id="sound" class="btn small"></button></header>
+  <header><h2 id="room-title"></h2><button id="back" class="btn small">뒤로</button></header>
   <div id="room-body"></div>
+  <nav id="tabs"><button id="make" class="btn small">물건</button><button id="book" class="btn small"></button><button id="whole" class="btn small"></button><button id="sound" class="btn small"></button></nav>
   <div class="row"><button id="pickstage" class="btn">판 고르기</button><button id="gather" class="btn main"></button></div>
+</section>
+<section id="sewing" class="sheet" hidden>
+  <h2 id="sew-title"></h2><p id="sew-note" role="status"></p>
+  <canvas id="sew-view" aria-label="바늘이 표시 위에 올 때 누르세요"></canvas>
+  <div class="row"><button id="sew-quit" class="btn">그만두기</button><button id="stitch" class="btn main">꿰기!</button></div>
 </section>
 <section id="menu" class="sheet" hidden>
   <h2>실 모으러 가기</h2>
