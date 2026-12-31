@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6a58">
+<meta name="robots" content="noindex">
+<title>십자포화 맛보기 3가지</title>
+  <script type="module" crossorigin src="./assets/index-C8SoVSpk.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D05DNjue.css">
+</head>
+<body>
+<div id="loading" role="status">실을 꿰는 중이에요…<small>처음 열 때는 몇 초 걸려요</small></div>
+<canvas id="view" aria-label="놀이 화면"></canvas>
+<div id="hud" hidden>
+  <button id="stop" class="btn small">멈춤</button>
+  <div class="mid"><b id="name"></b><div id="bar-wrap"><small id="bar-name"></small><div class="track"><i id="bar"></i></div></div></div>
+  <div class="side"><b id="life"></b><span id="score"></span></div>
+</div>
+<div id="has"></div>
+<div id="shouts" aria-hidden="true"></div>
+<div id="flash"></div>
+<div id="guide" hidden><i></i><p id="guide-text"></p></div>
+<section id="menu" class="sheet" hidden>
+  <h2>어떤 게 재미있나요?</h2><p>1~2분짜리 놀이 세 가지예요. 아무거나 골라 보세요.</p>
+  <div id="games" class="list"></div><p id="sent" role="status" hidden></p>
+  <div class="row"><button id="sound" class="btn small"></button><button id="send" class="btn small">기록 보내기</button></div>
+</section>
+<section id="pick" class="sheet" hidden><h2>누구의 힘을 빌릴까요?</h2><div id="cards" class="list"></div></section>
+<section id="pause" class="sheet center" hidden><h2>잠깐 멈췄어요</h2><div class="row"><button id="quit" class="btn">그만하기</button><button id="go-on" class="btn main">계속하기</button></div></section>
+<section id="result" class="sheet center" hidden>
+  <h2 id="result-title"></h2><p id="result-text"></p>
+  <p class="ask">해 보니 어땠나요?</p><div id="votes"></div>
+  <div class="row"><button id="other" class="btn">다른 놀이</button><button id="again" class="btn main">한 번 더</button></div>
+</section>
+</body>
+</html>
