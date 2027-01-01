@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6a58">
+<meta name="robots" content="noindex">
+<title>십자포화 새 10판</title>
+  <script type="module" crossorigin src="./assets/index-CI_Bj4wu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bl0NiLtm.css">
+</head>
+<body>
+<div id="loading" role="status">실을 꿰는 중이에요…<small>처음 열 때는 몇 초 걸려요</small></div>
+<canvas id="view" aria-label="게임판. 숫자 키 1~4로 줄을 고를 수 있어요."></canvas>
+<div id="hud" hidden>
+  <button id="list" class="btn small">판</button>
+  <div class="mid"><b id="name"></b><div class="track"><i id="bar"></i></div></div>
+  <button id="again" class="btn small">다시</button>
+</div>
+<div id="float"><button id="undo" class="btn main"></button></div>
+<p id="trait" hidden></p>
+<div id="card" role="status" hidden><b></b><span></span></div>
+<div id="hand" hidden></div>
+<div id="room-bar" hidden><p id="room-text"></p><button id="room-go" class="btn main"></button></div>
+<section id="menu" class="sheet" hidden>
+  <h2>판 고르기</h2><div id="stages"></div><p id="sent" role="status" hidden></p>
+  <div class="row"><button id="sound" class="btn small"></button><button id="send" class="btn small">기록 보내기</button><button id="to-room" class="btn small">방 보기</button></div>
+  <div class="row"><button id="go" class="btn main"></button></div>
+</section>
+<section id="gift" class="sheet center" hidden><h2>무엇을 만들까요?</h2><p>방금 완성한 그림으로 만들어요.</p><div id="gifts"></div></section>
+<section id="result" class="sheet low center" hidden>
+  <div id="result-face"></div><div id="result-stars" class="stars"></div><h2 id="result-title"></h2><p id="result-text"></p><div id="result-buttons"></div>
+</section>
+</body>
+</html>
